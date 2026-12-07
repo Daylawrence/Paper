@@ -5,7 +5,7 @@
 ## 1. 论文原文 PDF
 
 - Sicheng Zuo 等，CVPR 2026，pp. 14658–14668：[会议正式记录](https://openaccess.thecvf.com/content/CVPR2026/html/Zuo_DVGT_Driving_Visual_Geometry_Transformer_CVPR_2026_paper.html)。
-- 本期阅读版本：arXiv:2512.16919v2，2026-06-03 更新。[原文 PDF（已读取）](https://arxiv.org/pdf/2512.16919v2)；[arXiv 入口](https://arxiv.org/abs/2512.16919)；[作者主页](https://wzzheng.net/DVGT/)。
+- 本期阅读版本：arXiv:2512.16919v2，2026-06-03 更新。[原文 PDF（已读取，文件标注 v2）](https://arxiv.org/pdf/2512.16919)（显式 v2 后缀链接请求未成功，使用已读取的官方 PDF 入口）；[arXiv 入口](https://arxiv.org/abs/2512.16919)；[作者主页](https://wzzheng.net/DVGT/)。
 - 原始 PDF 未复制到本仓库：未确认允许在第三方公开仓库重新分发的授权（arXiv 记录为 nonexclusive-distrib，不能视为开放再分发许可）。保留官方原文链接。
 
 ## 2. 推荐理由
